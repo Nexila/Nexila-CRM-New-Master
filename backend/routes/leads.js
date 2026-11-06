@@ -93,6 +93,12 @@ router.post("/create", auth, leadController.createLead);
 
 //create public - nexila changes - 28/4/2026
 router.post("/create-public", leadController.createLead);
+
+router.post(
+  "/create-group-public",
+  leadController.createGroupInternship
+);
+
 // LIST1
 router.get("/", auth, leadController.listLeads);
 

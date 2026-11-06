@@ -2042,7 +2042,8 @@ useEffect(() => {
   "joinstatus",
   "createdBy",
   'razorpaySignature', 
-  'paidAt'
+  'paidAt',
+  'groupInternshipId'
 ];
 
     const isDemoScheduled = data.leadstatus === "Demo Scheduled";

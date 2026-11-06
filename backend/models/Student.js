@@ -183,6 +183,11 @@ paidAt: {
   type: Date,
   default: null,
 },
+groupInternshipId: {
+  type: String,
+  default: null,
+  index: true,
+},
 
   createdAt: {
     type: Date,
