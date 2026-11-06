@@ -1,6 +1,11 @@
-template/src/feature-module/hackathon/hackathonList.tsx - DONE
-backend/controllers/hackathonController.js - DONE
-backend/controllers/hackathonProjectController.js - DONE
-backend/routes/hackathon.js - DONE
-backend/services/watiServiceHackathonFinalSemi.js (New File) - DONE
-backend/services/watiService.js - DONE
+backend/controllers/leadController.js
+backend/models/InternGrpCounter.js (New File)
+backend/models/Lead.js
+backend/models/Student.js
+backend/routes/leads.js
+backend/utils/generateGroupInternshipID.js (New File)
+template/src/feature-module/Pages/crm-module/leads/leadsDetails.tsx
+template/src/feature-module/Pages/crm-module/leads/modal/modalLeads.tsx
+----------------------------------------------------
+https://crm.nexilatechnologies.com/
+ 
