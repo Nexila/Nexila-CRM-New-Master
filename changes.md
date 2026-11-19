@@ -1,6 +1,6 @@
-backend/LeadServices/leadWatiService.js (New File) - 
-backend/LeadServices/leadWatiTemplate.js (New File) - 
-backend/controllers/leadController.js (New File) - 
+backend/LeadServices/leadWatiService.js (New File) - DONE
+backend/LeadServices/leadWatiTemplate.js (New File) - DONE
+backend/controllers/leadController.js - DONE
 ----------------------------------------------------
 https://crm.nexilatechnologies.com/
  
