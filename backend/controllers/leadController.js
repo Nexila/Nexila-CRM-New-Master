@@ -19,6 +19,12 @@ const generateGroupInternshipID = require(
 );
 
 const createLeadWatiMsg  = require("../LeadServices/leadWatiService.js"); 
+const {
+  sendLeadFollowUpWati,
+  sendLeadNotReachableWati,
+  sendLeadNotInterestedWati,
+  sendLeadStudentWati,
+} = require("../LeadServices/leadUpdateStatusWatiService.js");
 
 exports.createLead = async (req, res) => {
   try {
@@ -1574,7 +1580,36 @@ exports.updateLead = async (req, res) => {
         leadId: updatedLead._id,
       });
     }
+// --------------------------------------------------
+// 7. SEND WATI BASED ON LEAD STATUS
+// --------------------------------------------------
 
+if (oldLead.leadstatus !== updatedLead.leadstatus) {
+
+  const status = updatedLead.leadstatus;
+
+  if (
+    ["Follow-Up 1", "Follow-Up 2", "Follow-Up 3"].includes(status)
+  ) {
+    await sendLeadFollowUpWati(updatedLead);
+  }
+
+  else if (
+    ["Not Answering", "Switch-off"].includes(status)
+  ) {
+    await sendLeadNotReachableWati(updatedLead);
+  }
+
+  else if (
+    ["Not interested", "Drop Out"].includes(status)
+  ) {
+    await sendLeadNotInterestedWati(updatedLead);
+  }
+
+  else if (status === "Student") {
+    await sendLeadStudentWati(updatedLead);
+  }
+}
     return res.json({
       success: true,
       message: "Lead updated successfully",
