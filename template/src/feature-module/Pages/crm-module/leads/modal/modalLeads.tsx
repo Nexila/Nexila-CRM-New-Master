@@ -2448,7 +2448,7 @@ useEffect(() => {
               </div>
 
               <div className="col-md-6 mb-3">
-                <label className="form-label">Graduate</label>
+                <label className="form-label">Graduate<span className="text-danger">*</span></label>
                 <TypeableDropdown
                   name="graduate"
                   value={formData.graduate || ""}
@@ -2847,7 +2847,7 @@ useEffect(() => {
                 </div>
 
                 <div className="col-md-6 mb-3">
-                  <label className="form-label">Graduate</label>
+                  <label className="form-label">Graduate<span className="text-danger">*</span></label>
                   <TypeableDropdown
                     name="graduate"
                     value={lead.graduate || ""}

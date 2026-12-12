@@ -88,6 +88,7 @@ export const CATEGORYS = [
   "Working Professional - Non-Technical",
   "College Student - Final Year",
   "College Student - (1st - Pre Final Year)",
+  "Other"
 ];
 export const CATEGORY = [
   "Graduate - Job Seeker",
@@ -299,7 +300,9 @@ export const Currency = [
   { value: "Ph.D.", label: "Ph.D." },
   { value: "Other", label: "Other" },
 ];
-export const COLLEGES: string[] = ["A.V.C.College (Autonomous)",
+export const COLLEGES: string[] = [
+    "Others",
+    "A.V.C.College (Autonomous)",
     "A.V.S. College of Science",
     "Aalim Muhammed Salegh College of Engineering",
     "Aarupadai Veedu Institute of Technology",
