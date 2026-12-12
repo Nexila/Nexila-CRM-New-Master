@@ -3,6 +3,7 @@ const router = express.Router();
 const studentController = require("../controllers/studentController");
 const auth = require("../middleware/auth");
 
+router.get("/crmallstudents", studentController.getStudents);
 router.get("/", auth, studentController.getStudents);
 router.get("/:id/payments", auth, studentController.getStudentPayments);
 router.put("/pay-fee/:id", auth, studentController.payStudentFee);
